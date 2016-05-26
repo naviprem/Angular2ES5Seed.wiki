@@ -5,7 +5,7 @@ In this example we have 2 components,
 1. AppComponent
 2. ListComponent
 
-app.component.js
+###app.component.js
 ```
 var ng = {
     core : require("@angular/core"),
@@ -39,3 +39,9 @@ AppComponent.annotations = [
 ]
 module.exports = AppComponent;
 ```
+
+###app.component.html
+```
+<router-outlet></router-outlet>
+```
+
