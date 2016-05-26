@@ -3,7 +3,7 @@
 
 In this example, ListComponent is configured as a default route on AppComponent.
 
-###app.component.js
+####app.component.js
 Define the 'RouteConfig' on AppComponent and set 'useAsDefault' as true.
 ```
 var ng = {
@@ -37,7 +37,7 @@ AppComponent.annotations = [
 module.exports = AppComponent;
 ```
 
-###app.component.html
+####app.component.html
 Add 'router-outlet' directive to the html
 ```
 <router-outlet></router-outlet>
