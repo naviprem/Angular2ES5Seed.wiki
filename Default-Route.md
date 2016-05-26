@@ -1,10 +1,10 @@
 
-(for complete sample code refer '[routes](https://github.com/naviprem/Angular2ES5Seed/tree/routes)' branch of this repo)
+(For complete sample code refer '[routes](https://github.com/naviprem/Angular2ES5Seed/tree/routes)' branch of this repo)
 
 In this example, ListComponent is configured as a default route on AppComponent.
 
 ####app.component.js
-Define the 'RouteConfig' on AppComponent and set 'useAsDefault' as true.
+Define the 'RouteConfig' on AppComponent and set 'useAsDefault' to true.
 ```
 var ng = {
     core : require("@angular/core"),
