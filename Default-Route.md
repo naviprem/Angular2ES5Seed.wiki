@@ -38,13 +38,13 @@ module.exports = AppComponent;
 ```
 
 ####app.component.html
-Add 'router-outlet' directive to the html
+Add 'router-outlet' directive to the app.component.html.
 ```
 <router-outlet></router-outlet>
 ```
 
 ####main.js
-bootstrap AppComponent with 'ng.router.ROUTER_PROVIDERS'.
+Bootstrap AppComponent with 'ng.router.ROUTER_PROVIDERS'.
 ```
 var ng = {
     platformBrowserDynamic : require("@angular/platform-browser-dynamic"),
@@ -74,4 +74,3 @@ Finally, do not forget to add 'base' tag to index.html
 
 </html>
 ```
-
